@@ -6,7 +6,7 @@ A state observer predicts the current a *healthy* line should carry. The differe
 
 ## Simulink System Model
 
-![Simulink System Model](System%20Design/SIMULINK_Diagram.png)
+![Simulink System Model](System%20Design/SIMULINK_Diagram.jpg)
 
 ## How to run the 8 test cases
  
