@@ -26,7 +26,20 @@ For each case: edit the four variables, **run `HIF_Init.m`** (this reloads the a
 All cases use `t_event = 0.1` s.
  
 ---
- 
+ ## Output Waveforms — Dry Asphalt Fault (ONLY)
+
+| Line Current & Residual | Fault Current (i_f) |
+| :---: | :---: |
+| ![Line Current & Residual](<Outputs/2. Dry Asphalt fault/Line Current & Residual.png>) | ![Fault Current](<Outputs/2. Dry Asphalt fault/I_f.png>) |
+
+| Harmonic Ratios (d3, d5, d7) | Residual Energy |
+| :---: | :---: |
+| ![Harmonic Ratios](<Outputs/2. Dry Asphalt fault/Harmonic ratios.png>) | ![Residual Energy](<Outputs/2. Dry Asphalt fault/Energy.png>) |
+
+| Trip Decision Logic |
+| :---: |
+| ![Decision](<Outputs/2. Dry Asphalt fault/Decision.png>) |
+
 ## Results
  
 Values observed in Simulink.
