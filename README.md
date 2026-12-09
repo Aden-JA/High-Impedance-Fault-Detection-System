@@ -4,6 +4,10 @@ A MATLAB/Simulink simulation of a **high-impedance fault (HIF)** protection sche
  
 A state observer predicts the current a *healthy* line should carry. The difference between that prediction and the measured current (the **residual**) is analysed with a recursive sliding DFT, and a two-condition decision with a persistence requirement issues a latched trip command. The trip fires for sustained, harmonic-rich arcing and **does not fire for load changes**.
 
+## Simulink System Model
+
+![Simulink System Model](System%20Design/SIMULINK_Diagram.png)
+
 ## How to run the 8 test cases
  
 For each case: edit the four variables, **run `HIF_Init.m`** (this reloads the arc parameters for the chosen surface), then run the model. Do not change `R_load` itself. The load-step cases change only the plant's copy through `dR_load`; the observer is deliberately not told.
